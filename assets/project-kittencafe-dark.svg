@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="210" viewBox="0 0 880 210" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" role="img" aria-label="erik@unaj:~/projects/kitten-cafe">
+  <rect x="0.5" y="0.5" width="879" height="209" rx="10" fill="#11161d" stroke="#30363d" stroke-width="1"/>
+  <path d="M 1 10.5 A 9.5 9.5 0 0 1 10.5 1 L 869.5 1 A 9.5 9.5 0 0 1 879 10.5 L 879 32 L 1 32 Z" fill="#161b22"/>
+  <line x1="1" y1="32" x2="879" y2="32" stroke="#30363d" stroke-width="1"/>
+  <circle cx="18" cy="16.5" r="5" fill="#ff5f56"/>
+  <circle cx="35" cy="16.5" r="5" fill="#ffbd2e"/>
+  <circle cx="52" cy="16.5" r="5" fill="#27c93f"/>
+  <text x="440.0" y="20.5" text-anchor="middle" font-size="11.5" fill="#8b949e">erik@unaj:~/projects/kitten-cafe</text>
+  <text x="28" y="64" font-size="13" fill="#3fb950">$</text>
+  <text x="42" y="64" font-size="13" fill="#58a6ff">cat</text>
+  <text x="74" y="64" font-size="13" fill="#8b949e">./projects/kitten-cafe</text>
+  <rect x="692.1" y="48" width="159.9" height="24" rx="5" fill="#132e1b" stroke="#2ea043" stroke-width="1"/>
+  <text x="772.05" y="64" text-anchor="middle" font-size="12" font-weight="600" fill="#3fb950">LIVE · onrender.com</text>
+
+  <text x="28" y="99" font-size="19" font-weight="700" fill="#e6edf3"><tspan fill="#e3b341">&gt;</tspan> Kitten Café</text>
+
+  <text x="28" y="125" font-size="13" fill="#8b949e">Cafetería online ficticia hecha para el curso Front-End JS (Talento Tech).</text>
+  <text x="28" y="146" font-size="13" fill="#8b949e">Catálogo, carrito, contacto y diseño responsive en tonos café, crema y dorado.</text>
+
+  <rect x="28.0" y="164" width="58.3" height="24" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="57.15" y="180" text-anchor="middle" font-size="12" font-weight="600" fill="#58a6ff">HTML5</text>
+  <rect x="96.3" y="164" width="51.0" height="24" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="121.8" y="180" text-anchor="middle" font-size="12" font-weight="600" fill="#58a6ff">CSS3</text>
+  <rect x="157.3" y="164" width="94.6" height="24" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="204.6" y="180" text-anchor="middle" font-size="12" font-weight="600" fill="#e3b341">JavaScript</text>
+  <rect x="261.9" y="164" width="72.8" height="24" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="298.3" y="180" text-anchor="middle" font-size="12" font-weight="600" fill="#79c0ff">Flexbox</text>
+  <rect x="344.7" y="164" width="80.1" height="24" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="384.75" y="180" text-anchor="middle" font-size="12" font-weight="600" fill="#79c0ff">CSS Grid</text>
+  <rect x="434.8" y="164" width="116.4" height="24" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="493.0" y="180" text-anchor="middle" font-size="12" font-weight="600" fill="#d2a8ff">Media Queries</text>
+  <rect x="561.2" y="164" width="109.1" height="24" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="615.75" y="180" text-anchor="middle" font-size="12" font-weight="600" fill="#e6edf3">Git &amp; GitHub</text>
+</svg>

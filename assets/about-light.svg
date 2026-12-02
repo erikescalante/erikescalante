@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="186" viewBox="0 0 880 186" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" role="img" aria-label="erik@unaj:~/notes.txt">
+  <rect x="0.5" y="0.5" width="879" height="185" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <path d="M 1 10.5 A 9.5 9.5 0 0 1 10.5 1 L 869.5 1 A 9.5 9.5 0 0 1 879 10.5 L 879 32 L 1 32 Z" fill="#f6f8fa"/>
+  <line x1="1" y1="32" x2="879" y2="32" stroke="#d0d7de" stroke-width="1"/>
+  <circle cx="18" cy="16.5" r="5" fill="#ff5f56"/>
+  <circle cx="35" cy="16.5" r="5" fill="#ffbd2e"/>
+  <circle cx="52" cy="16.5" r="5" fill="#27c93f"/>
+  <text x="440.0" y="20.5" text-anchor="middle" font-size="11.5" fill="#57606a">erik@unaj:~/notes.txt</text>
+  <text x="28" y="60" font-size="13" fill="#1a7f37">$</text>
+  <text x="42" y="60" font-size="13" fill="#0969da">cat</text>
+  <text x="74" y="60" font-size="13" fill="#1f2328">notes.txt</text>
+
+  <text x="28" y="92" font-size="13" fill="#1a7f37">&gt;</text>
+  <text x="44" y="92" font-size="13" fill="#1f2328">Estudiante avanzado en la carrera de <tspan fill="#8250df" font-weight="600">Ingeniería en Informática</tspan> en UNAJ.</text>
+
+  <text x="28" y="118" font-size="13" fill="#1a7f37">&gt;</text>
+  <text x="44" y="118" font-size="13" fill="#1f2328">Últimamente metido en backend con <tspan fill="#0550ae" font-weight="600">C# / .NET, SQL Server y JWT</tspan>.</text>
+
+  <text x="28" y="144" font-size="13" fill="#1a7f37">&gt;</text>
+  <text x="44" y="144" font-size="13" fill="#1f2328">También me gusta moverme en desarrollo web, bases de datos y <tspan fill="#9a6700">Linux</tspan>.</text>
+
+  <text x="28" y="170" font-size="13" fill="#57606a"># Armando proyectos propios y sumando conocimientos que me permitan crecer día a día.</text>
+</svg>
