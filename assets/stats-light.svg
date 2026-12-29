@@ -10,7 +10,7 @@
   <text x="28" y="60" font-size="13" fill="#1a7f37">$</text>
   <text x="42" y="60" font-size="13" fill="#0969da">gh</text>
   <text x="64" y="60" font-size="13" fill="#1f2328">stats --user erikescalante</text>
-  <text x="852" y="60" text-anchor="end" font-size="11" fill="#57606a">actualizado · 2026-12-27</text>
+  <text x="852" y="60" text-anchor="end" font-size="11" fill="#57606a">actualizado · 2026-12-29</text>
 
   <line x1="28" y1="76" x2="852" y2="76" stroke="#eaeef2" stroke-width="1"/>
   <line x1="440" y1="90" x2="440" y2="286" stroke="#eaeef2" stroke-width="1"/>
@@ -21,47 +21,47 @@
   </defs>
   <rect x="28" y="112" width="388" height="10" rx="5" fill="#f6f8fa"/>
   <g clip-path="url(#lang-bar-clip-light)">
-    <rect x="28.00" y="112" width="341.44" height="10" fill="#7346E6"/>
-    <rect x="369.44" y="112" width="17.46" height="10" fill="#1a7f37"/>
-    <rect x="386.90" y="112" width="12.03" height="10" fill="#9a6700"/>
-    <rect x="398.93" y="112" width="8.54" height="10" fill="#0550ae"/>
-    <rect x="407.47" y="112" width="8.53" height="10" fill="#bc4c00"/>
+    <rect x="28.00" y="112" width="345.71" height="10" fill="#7346E6"/>
+    <rect x="373.71" y="112" width="15.91" height="10" fill="#1a7f37"/>
+    <rect x="389.62" y="112" width="10.86" height="10" fill="#9a6700"/>
+    <rect x="400.48" y="112" width="7.76" height="10" fill="#0550ae"/>
+    <rect x="408.24" y="112" width="7.76" height="10" fill="#bc4c00"/>
   </g>
   <circle cx="33" cy="144" r="4.5" fill="#7346E6"/>
   <text x="47" y="148" font-size="12.5" font-weight="600" fill="#1f2328">C#</text>
   <rect x="180" y="141" width="170" height="6" rx="3" fill="#f6f8fa"/>
-  <rect x="180" y="141" width="149.6" height="6" rx="3" fill="#7346E6"/>
-  <text x="416" y="148" text-anchor="end" font-size="12" fill="#57606a">88.0%</text>
+  <rect x="180" y="141" width="151.5" height="6" rx="3" fill="#7346E6"/>
+  <text x="416" y="148" text-anchor="end" font-size="12" fill="#57606a">89.1%</text>
   <circle cx="33" cy="172" r="4.5" fill="#1a7f37"/>
   <text x="47" y="176" font-size="12.5" font-weight="600" fill="#1f2328">Python</text>
   <rect x="180" y="169" width="170" height="6" rx="3" fill="#f6f8fa"/>
-  <rect x="180" y="169" width="7.6" height="6" rx="3" fill="#1a7f37"/>
-  <text x="416" y="176" text-anchor="end" font-size="12" fill="#57606a">4.5%</text>
+  <rect x="180" y="169" width="7.0" height="6" rx="3" fill="#1a7f37"/>
+  <text x="416" y="176" text-anchor="end" font-size="12" fill="#57606a">4.1%</text>
   <circle cx="33" cy="200" r="4.5" fill="#9a6700"/>
   <text x="47" y="204" font-size="12.5" font-weight="600" fill="#1f2328">JavaScript</text>
   <rect x="180" y="197" width="170" height="6" rx="3" fill="#f6f8fa"/>
-  <rect x="180" y="197" width="5.3" height="6" rx="3" fill="#9a6700"/>
-  <text x="416" y="204" text-anchor="end" font-size="12" fill="#57606a">3.1%</text>
+  <rect x="180" y="197" width="4.8" height="6" rx="3" fill="#9a6700"/>
+  <text x="416" y="204" text-anchor="end" font-size="12" fill="#57606a">2.8%</text>
   <circle cx="33" cy="228" r="4.5" fill="#0550ae"/>
   <text x="47" y="232" font-size="12.5" font-weight="600" fill="#1f2328">CSS</text>
   <rect x="180" y="225" width="170" height="6" rx="3" fill="#f6f8fa"/>
   <rect x="180" y="225" width="4.0" height="6" rx="3" fill="#0550ae"/>
-  <text x="416" y="232" text-anchor="end" font-size="12" fill="#57606a">2.2%</text>
+  <text x="416" y="232" text-anchor="end" font-size="12" fill="#57606a">2.0%</text>
   <circle cx="33" cy="256" r="4.5" fill="#bc4c00"/>
   <text x="47" y="260" font-size="12.5" font-weight="600" fill="#1f2328">HTML</text>
   <rect x="180" y="253" width="170" height="6" rx="3" fill="#f6f8fa"/>
   <rect x="180" y="253" width="4.0" height="6" rx="3" fill="#bc4c00"/>
-  <text x="416" y="260" text-anchor="end" font-size="12" fill="#57606a">2.2%</text>
+  <text x="416" y="260" text-anchor="end" font-size="12" fill="#57606a">2.0%</text>
 
   <text x="464" y="100" font-size="12" font-weight="600" fill="#57606a">actividad</text>
   <rect x="464" y="112" width="122" height="50" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
-  <text x="525.0" y="136" text-anchor="middle" font-size="18" font-weight="700" fill="#1a7f37">348</text>
+  <text x="525.0" y="136" text-anchor="middle" font-size="18" font-weight="700" fill="#1a7f37">350</text>
   <text x="525.0" y="153" text-anchor="middle" font-size="10.5" fill="#57606a">commits (12m)</text>
   <rect x="597" y="112" width="122" height="50" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
-  <text x="658.0" y="136" text-anchor="middle" font-size="18" font-weight="700" fill="#0969da">58</text>
+  <text x="658.0" y="136" text-anchor="middle" font-size="18" font-weight="700" fill="#0969da">59</text>
   <text x="658.0" y="153" text-anchor="middle" font-size="10.5" fill="#57606a">días activos</text>
   <rect x="730" y="112" width="122" height="50" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
-  <text x="791.0" y="136" text-anchor="middle" font-size="18" font-weight="700" fill="#8250df">8</text>
+  <text x="791.0" y="136" text-anchor="middle" font-size="18" font-weight="700" fill="#8250df">9</text>
   <text x="791.0" y="153" text-anchor="middle" font-size="10.5" fill="#57606a">repositorios</text>
 
   <text x="464" y="182" font-size="11" fill="#57606a">últimas 26 semanas</text>
@@ -250,8 +250,10 @@
   <rect x="827" y="248" width="11" height="11" rx="2" fill="#ebedf0" stroke="#d0d7de" stroke-width="0.8"><title>2026-12-24: 0 contribuciones</title></rect>
   <rect x="827" y="262" width="11" height="11" rx="2" fill="#ebedf0" stroke="#d0d7de" stroke-width="0.8"><title>2026-12-25: 0 contribuciones</title></rect>
   <rect x="827" y="276" width="11" height="11" rx="2" fill="#ebedf0" stroke="#d0d7de" stroke-width="0.8"><title>2026-12-26: 0 contribuciones</title></rect>
-  <rect x="841" y="192" width="11" height="11" rx="2" fill="#9be9a8"><title>2026-12-27: 6 contribuciones</title></rect>
+  <rect x="841" y="192" width="11" height="11" rx="2" fill="#40c463"><title>2026-12-27: 7 contribuciones</title></rect>
+  <rect x="841" y="206" width="11" height="11" rx="2" fill="#9be9a8"><title>2026-12-28: 2 contribuciones</title></rect>
+  <rect x="841" y="220" width="11" height="11" rx="2" fill="#ebedf0" stroke="#d0d7de" stroke-width="0.8"><title>2026-12-29: 0 contribuciones</title></rect>
 
   <line x1="28" y1="298" x2="852" y2="298" stroke="#eaeef2" stroke-width="1"/>
-  <text x="28" y="319" font-size="11.5" fill="#57606a">racha actual: <tspan font-weight="600" fill="#1a7f37">1 día</tspan>  ·  mejor racha: <tspan font-weight="600" fill="#0969da">9 días</tspan>  ·  último aporte: <tspan font-weight="600" fill="#1f2328">2026-12-27</tspan></text>
+  <text x="28" y="319" font-size="11.5" fill="#57606a">racha actual: <tspan font-weight="600" fill="#1a7f37">2 días</tspan>  ·  mejor racha: <tspan font-weight="600" fill="#0969da">9 días</tspan>  ·  último aporte: <tspan font-weight="600" fill="#1f2328">2026-12-28</tspan></text>
 </svg>
